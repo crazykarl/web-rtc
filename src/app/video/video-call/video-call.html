@@ -1,0 +1,31 @@
+<div class="centered">
+    <div>
+        <span class="italic">Call Id: {{callId}}</span>
+    </div>
+    <button matButton="filled" [cdkCopyToClipboard]="callUrl">Copy Call Link</button>
+</div>
+<div class="video-container">
+
+    <div class="remote">
+        <video class="remote" [srcObject]="remoteStream" [muted]="false" autoplay playsInline>
+        </video>
+        <div [ngClass]="remoteVideo() ? 'placeholder hidden' : 'placeholder'">
+            <div>
+                <h1>Audio Only</h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="local">
+        <video class="local" [srcObject]="localStream" [muted]="true" autoplay playsInline>
+
+        </video>
+        <div class="placeholder" [ngClass]="localVideo() ? 'hidden' : ''">
+            <div>
+                <div>
+                <h4>Audio Only</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

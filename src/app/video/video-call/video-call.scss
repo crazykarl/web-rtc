@@ -1,0 +1,88 @@
+.video-container{
+    position: relative;
+    height: 70vh;
+    width: 80vw;
+    left: 10vw;
+}
+
+div.local{
+    position: absolute;
+    height: 20vh;
+    width: 20vh;
+    bottom: 0px;
+    right: 0px;
+    border: solid 1px #f5f5f5;
+    overflow: hidden;
+    border-radius: 10px;
+    border-bottom-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+video.local {
+    height: 100%;
+    width: 100%;
+}
+div.remote{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    border: solid 1px #f5f5f5;
+    border-radius: 10px;
+}
+video.remote{
+    height: 100%;
+    width: 100%;
+}
+.italic{
+    font-style: italic;
+}
+.placeholder{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 10;
+}
+
+.remote .placeholder > div {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+}
+.remote .placeholder > div > div{
+    text-align: center;
+    top: 50%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+}
+.local .placeholder > div{
+    height: 90%;
+    width: 90%;
+    border: solid 1px cyan;
+    background: darkblue;
+    border-radius: 100px;
+    margin-top: 5%;
+    margin-left: 5%;
+    
+}
+.local > .placeholder > div > div{
+    text-align: center;
+    top: 50%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+}
+.placeholder > div> div > h4{
+    margin: 0;
+
+}
+.placeholder > div > h1 {
+    margin: 0;
+}
+.placeholder.hidden{
+    display: none;
+}
